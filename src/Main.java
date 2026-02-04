@@ -1,3 +1,4 @@
+//Victor M. CSCI 1660 2/3/20206//
 public class Main {
     public static void main(String[] args) {
         int[] highTemp = {45,29,10,22,41,28,33};
